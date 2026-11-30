@@ -23,7 +23,7 @@ const CALENDRIER = {
   },
 
   jours: {
-    1:  { titre: "EXEMPLE : un message", message: "Ici, un petit mot rien que pour elle.\n\nOn peut écrire plusieurs paragraphes." },
+    1:  { titre: "Pour bien commencer décembre", message: "Pour bien commencer le mois de décembre, un petit cadeau pour occuper tes soirées." },
     2:  { titre: "EXEMPLE : une photo", photo: "exemple.svg", legende: "Une légende sous la photo.", message: "Un souvenir à raconter." },
     3:  { titre: "EXEMPLE : une date", message: "Prépare-toi...", rdv: { quand: "Samedi 5 décembre, 20h", ou: "Lieu surprise", details: "Tenue chaude conseillée." } },
     4:  {}, 5:  {}, 6:  {}, 7:  { titre: "I'm BACKKKK", message: "Dîner de ton choix quand ça t'arrange cette semaine." },

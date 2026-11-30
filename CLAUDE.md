@@ -23,7 +23,8 @@ Site statique (HTML, CSS, JS) qu'Alexis offre à sa copine Nine. En ligne via Gi
 - 9 : fait (Bon pour un Hirono, Pop Mart La Défense, vers midi, avec photo). À confirmer : heure précise, et si la figurine Ron Weasley de la photo est bien celle offerte.
 - 18 : BROUILLON visible dans la case. Cinéma, film provisoire « Avengers: Doomsday ». Manquent : confirmation du film, cinéma, heure. Retirer la mention de brouillon avant le 18 décembre.
 - 23 : fait (spectacle « Coucou ! » de Moguiz, 20h, Théâtre des Bouffes Parisiens, avec affiche).
-- 1, 2, 3 : exemples marqués « EXEMPLE », à remplacer.
+- 1 : fait (cadeau pour occuper ses soirées, paquet offert le 30 novembre). Photo manquante.
+- 2, 3 : exemples marqués « EXEMPLE », à remplacer.
 - 4, 5, 6, 8, 10 à 17, 19 à 22, 24 : vides.
 
 ## Questions encore ouvertes
