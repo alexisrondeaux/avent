@@ -24,8 +24,8 @@ const CALENDRIER = {
 
   jours: {
     1:  { titre: "Pour bien commencer décembre", photo: "coloriage.svg", message: "Pour bien commencer le mois de décembre, un petit cadeau pour occuper tes soirées.\n\nTu peux ouvrir ton paquet !" },
-    2:  { titre: "EXEMPLE : une photo", photo: "exemple.svg", legende: "Une légende sous la photo.", message: "Un souvenir à raconter." },
-    3:  { titre: "EXEMPLE : une date", message: "Prépare-toi...", rdv: { quand: "Samedi 5 décembre, 20h", ou: "Lieu surprise", details: "Tenue chaude conseillée." } },
+    2:  {},
+    3:  {},
     4:  {}, 5:  {}, 6:  {}, 7:  { titre: "I'm BACKKKK", message: "Dîner de ton choix quand ça t'arrange cette semaine." },
     8:  {},
     9:  { titre: "Bon pour un Hirono", photo: "hirono.png", rdv: { quand: "Mercredi 9 décembre, vers midi", ou: "Pop Mart, La Défense" } },
