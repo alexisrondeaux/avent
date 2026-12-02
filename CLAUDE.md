@@ -25,7 +25,7 @@ Site statique (HTML, CSS, JS) qu'Alexis offre à sa copine Nine. En ligne via Gi
 - 23 : fait (spectacle « Coucou ! » de Moguiz, 20h, Théâtre des Bouffes Parisiens, avec affiche).
 - 1 : fait (cadeau pour occuper ses soirées, paquet offert le 30 novembre à ouvrir en découvrant la case, illustration crayons de couleur dessinée en SVG).
 - 2 : fait (message bon courage, sans image).
-- 3 : vide (exemple retiré), message à venir, ouvre le 3 décembre.
+- 3 : fait (message donne tout aujourd'hui, appel le soir, sans image).
 - 4, 5, 6, 8, 10 à 17, 19 à 22, 24 : vides.
 
 ## Questions encore ouvertes
