@@ -24,7 +24,7 @@ const CALENDRIER = {
 
   jours: {
     1:  { titre: "Pour bien commencer décembre", photo: "coloriage.svg", message: "Pour bien commencer le mois de décembre, un petit cadeau pour occuper tes soirées.\n\nTu peux ouvrir ton paquet !" },
-    2:  {},
+    2:  { titre: "Bon courage bby", message: "Bon courage pour les deux prochains jours bby <333\n\nJe t'aime fort et t'es la plus forte." },
     3:  {},
     4:  {}, 5:  {}, 6:  {}, 7:  { titre: "I'm BACKKKK", message: "Dîner de ton choix quand ça t'arrange cette semaine." },
     8:  {},
