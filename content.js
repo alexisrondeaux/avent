@@ -26,7 +26,7 @@ const CALENDRIER = {
     1:  { titre: "Pour bien commencer décembre", photo: "coloriage.svg", message: "Pour bien commencer le mois de décembre, un petit cadeau pour occuper tes soirées.\n\nTu peux ouvrir ton paquet !" },
     2:  { titre: "Bon courage bby", message: "Bon courage pour les deux prochains jours bby <333\n\nJe t'aime fort et t'es la plus forte." },
     3:  { titre: "Donne tout aujourd'hui", message: "Allez, donne tout aujourd'hui !\n\nOn s'appelle ce soir, je te fais pleinssss de bisous." },
-    4:  {}, 5:  {}, 6:  {}, 7:  { titre: "I'm BACKKKK", message: "Dîner de ton choix quand ça t'arrange cette semaine." },
+    4:  { titre: "Bon week-end mon coeurrrr", message: "Bravo pour la semaine, t'es la plus forte !\n\nRepose-toi bien ce soir. J'pense fort à toi, tu me manquessss." }, 5:  {}, 6:  {}, 7:  { titre: "I'm BACKKKK", message: "Dîner de ton choix quand ça t'arrange cette semaine." },
     8:  {},
     9:  { titre: "Bon pour un Hirono", photo: "hirono.png", rdv: { quand: "Mercredi 9 décembre, vers midi", ou: "Pop Mart, La Défense" } },
     10: {},

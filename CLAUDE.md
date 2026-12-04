@@ -26,7 +26,8 @@ Site statique (HTML, CSS, JS) qu'Alexis offre à sa copine Nine. En ligne via Gi
 - 1 : fait (cadeau pour occuper ses soirées, paquet offert le 30 novembre à ouvrir en découvrant la case, illustration crayons de couleur dessinée en SVG).
 - 2 : fait (message bon courage, sans image).
 - 3 : fait (message donne tout aujourd'hui, appel le soir, sans image).
-- 4, 5, 6, 8, 10 à 17, 19 à 22, 24 : vides.
+- 4 : fait (message bon week-end, sans image).
+- 5, 6, 8, 10 à 17, 19 à 22, 24 : vides.
 
 ## Questions encore ouvertes
 - Autres sorties prévues en décembre, contenu spécial pour la case 24, autres idées (bons, souvenirs, chansons) : Alexis y réfléchit.
