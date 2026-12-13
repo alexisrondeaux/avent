@@ -20,7 +20,7 @@ Site statique (HTML, CSS, JS) qu'Alexis offre à sa copine Nine. En ligne via Gi
 
 ## État des cases (au 13 novembre 2026)
 - 7 : fait (« I'm BACKKKK », dîner de son choix). Photo manquante.
-- 9 : fait (Bon pour un Hirono, Pop Mart La Défense, vers midi, avec photo). À confirmer : heure précise, et si la figurine Ron Weasley de la photo est bien celle offerte.
+- 9 : vidée le 13 décembre (Hirono retiré à la demande d'Alexis, il prévoit autre chose).
 - 18 : BROUILLON visible dans la case. Cinéma, film provisoire « Avengers: Doomsday ». Manquent : confirmation du film, cinéma, heure. Retirer la mention de brouillon avant le 18 décembre.
 - 23 : fait (spectacle « Coucou ! » de Moguiz, 20h, Théâtre des Bouffes Parisiens, avec affiche).
 - 1 : fait (cadeau pour occuper ses soirées, paquet offert le 30 novembre à ouvrir en découvrant la case, illustration crayons de couleur dessinée en SVG).
@@ -29,7 +29,8 @@ Site statique (HTML, CSS, JS) qu'Alexis offre à sa copine Nine. En ligne via Gi
 - 4 : fait (message bon week-end, sans image).
 - 5 : fait (selfie au ski avec un nuage en forme de cœur ajouté dans le ciel, hâte de skier ensemble).
 - 6 : fait (selfie bisou au ski, bon dimanche, hâte de rentrer).
-- 8, 10 à 17, 19 à 22, 24 : vides.
+- 13 : fait (bon dimanche, bon courage dans ton travail). Fin du message dictée peu claire (« 3, devenir lundi »), à confirmer.
+- 8, 10, 11, 12, 14 à 17, 19 à 22, 24 : vides. Alexis a des cases de retard (8 à 12 déjà ouvertes et vides).
 
 ## Questions encore ouvertes
 - Autres sorties prévues en décembre, contenu spécial pour la case 24, autres idées (bons, souvenirs, chansons) : Alexis y réfléchit.
