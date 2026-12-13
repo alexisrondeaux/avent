@@ -33,7 +33,7 @@ Site statique (HTML, CSS, JS) qu'Alexis offre à sa copine Nine. En ligne via Gi
 - 4 : fait (message bon week-end, sans image).
 - 5 : fait (selfie au ski avec un nuage en forme de cœur ajouté dans le ciel, hâte de skier ensemble).
 - 6 : fait (selfie bisou au ski, bon dimanche, hâte de rentrer).
-- 13 : fait (bon dimanche, bon courage dans ton travail). Fin du message dictée peu claire (« 3, devenir lundi »), à confirmer.
+- 13 : fait (bon dimanche, bon courage dans ton travail, hâte de venir la voir lundi).
 - 14 à 17, 19 à 22, 24 : vides. Cases 8 à 12 remplies en rattrapage le 13 décembre, sans images.
 
 ## Questions encore ouvertes

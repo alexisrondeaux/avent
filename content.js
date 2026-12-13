@@ -34,7 +34,7 @@ const CALENDRIER = {
     10: { titre: "La plus belle du monde", message: "T'es la plus belle du monde.\n\nJe t'aime fort." },
     11: { titre: "Date avec mon bébé d'amour", message: "Ce soir, date avec mon bébé d'amour !", rdv: { quand: "Vendredi 11 décembre", ou: "Ciné + resto" } },
     12: { titre: "Le plus heureux du monde", message: "Je suis le plus heureux du monde quand je me réveille avec toi à côté." },
-    13: { titre: "Bon dimanche mon cœur", message: "Bon dimanche mon cœur, bon courage dans ton travail <3" },
+    13: { titre: "Bon dimanche mon cœur", message: "Bon dimanche mon cœur, bon courage dans ton travail <3\n\nTrop hâte de venir te voir lundi !" },
     14: {}, 15: {}, 16: {}, 17: {},
     18: { titre: "Cinéma", message: "[BROUILLON, À FINALISER : film provisoire, cinéma et heure à choisir]", rdv: { quand: "Vendredi 18 décembre", details: "Avengers: Doomsday" } },
     19: {}, 20: {}, 21: {}, 22: {},
